@@ -14,9 +14,17 @@ When you run OnlyV for the first time, you will be prompted to download a Bible 
 
 This section describes each of the settings in detail. Note that I try to keep the documentation up-to-date and it may at times refer to functions or settings that are only available in a pre-release version of the software.
 
-**Display => Media Monitor** - OnlyV lists all of the display devices attached to your PC. Select the one you want to display the images on.
+**Bibles => Bible epub file** - OnlyV lists all of the Bible epub files that you have downloaded. Select the one you want to use. Note that the changes are applied immediately which means that if you are displaying an image, the text will be updated as soon as a new epub file is selected.
+
+**Display => Media monitor** - OnlyV lists all of the display devices attached to your PC. Select the one you want to display the images on.
 
 **Display => JW Library compatibility mode** - If checked, OnlyV will attempt to cooperate with the JW Library app (and JW Library Sign Language app) over use of the media display. If you use this mode it's recommended that you have a plain black Windows desktop on the media monitor.
+
+**Image Style => Theme** - Select from a list of available themes. An OnlyV theme determines image properties such as typeface, colour, background image, etc. It is possible to create your own themes - more information on this asap.
+
+**Image Style => Text scaling** - Use the slider to override the size of the text that is specified in the theme.
+
+**Image Style => Use background image** - If checked, this setting will override that specified in the theme. Has no effect if the theme doesn't include a background image.
 
 **Miscellaneous => Main window always on top** - If checked, the OnlyV window remains on top of others. Note that OnlyV automatically remains on top when media is being displayed.
 
