@@ -26,6 +26,18 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Image Style => Use background image** - If checked, this setting will override that specified in the theme. Has no effect if the theme doesn't include a background image.
 
+**Image Style => Auto fit** - If checked, OnlyV will make small adjustments to font size and/or margins to prevent small amounts of 'orphaned' text.
+
+**Image Style => Use ellipses to indicate non-contiguous verses** - If checked, OnlyV inserts an ellipsis between non-contiguous verses. For example if you have chosen to display verses 1-5 and verse 7, an ellipsis is shown between the end of verse 5 and the start of verse 7.
+
+**Image Style => Show a tilde between paragraphs in a single verse** - If checked, OnlyV inserts a tilde character between paragraphs when a single verse contains multiple paragraphs. This typically occurs in sections of poetry or songs (e.g. in the Psalms).
+
+**Image Style => Trim punctuation**
+
+**Image Style => Trim quotation marks**
+
+**Image Style => Show verse numbers** - If checked, verse numbers are shown as superscript text.
+
 **Miscellaneous => Main window always on top** - If checked, the OnlyV window remains on top of others. Note that OnlyV automatically remains on top when media is being displayed.
 
 **Miscellaneous => Logging Level** - This refers to the level of detail that is recorded in the OnlyV log files. The levels appear in order of descending verbosity. The default value is "Information". It's important that you DO NOT set the level to Debug or Verbose unless investigating a problem. The log files are stored in "Documents\OnlyV\Logs".
