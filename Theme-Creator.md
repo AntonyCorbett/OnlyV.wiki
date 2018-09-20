@@ -16,6 +16,6 @@ OnlyV includes a tool to create and modify themes. The various parameters are de
 
 Use the buttons at the top left of the window to Add, Open or Save themes. Note that OnlyV theme files are stored in the following 2 locations:
 
-**CommonAppData\OnlyV\ThemeFiles** - this location is common to all users on the PC and it's where OnlyV installer places the pre-defined themes. You can edit and save themes in this folder but OnlyV may overwrite the standard themes during subsequent updates.
+**CommonAppData\OnlyV\ThemeFiles** - this location is common to all users on the PC and it's where the OnlyV installer places the pre-defined themes. You can edit and save themes in this folder but OnlyV may overwrite the standard themes during subsequent updates.
 
 **Documents\OnlyV\ThemeFiles** - this folder is unique to each user and it's where you would normally store newly-created themes.
