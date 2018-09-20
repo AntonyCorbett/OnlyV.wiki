@@ -1,4 +1,4 @@
-OnlyV includes a tool to create and modify themes. The various parameters are described below:
+OnlyV includes a tool to create and modify OnlyV themes. The old Bible Text Image tool that was bundled with SoundBox 3.1 allowed you to modify all of the design parameters in the tool itself, but in OnlyV I have introduced the concept of themes that control the general layout, fonts and colour scheme that are applied during image creation. This makes the OnlyV user interface much simpler while allowing those with good graphics design skills the opportunity to generate or modify themes as required. The various theme parameters are described below:
 
 ## Parameters
 
