@@ -20,7 +20,7 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Display => JW Library compatibility mode** - If checked, OnlyV will attempt to cooperate with the JW Library app (and JW Library Sign Language app) over use of the media display. If you use this mode it's recommended that you have a plain black Windows desktop on the media monitor.
 
-**Image Style => Theme** - Select from a list of available themes (currently a rather limited selection). An OnlyV theme determines image properties such as typeface, colour, background image, etc. It is possible to create your own themes - more information on this asap.
+**Image Style => Theme** - Select from a list of available themes (currently a rather limited selection). An OnlyV theme determines image properties such as typeface, colour, background image, etc. It is possible to create your own themes using the [OnlyV Theme Creator tool](Theme Creator).
 
 **Image Style => Text scaling** - Use the slider to override the size of the text that is specified in the theme.
 
