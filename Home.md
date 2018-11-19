@@ -40,6 +40,8 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Miscellaneous => Main window always on top** - If checked, the OnlyV window remains on top of others. Note that OnlyV automatically remains on top when media is being displayed.
 
+**Miscellaneous => Allow verse editing** - If checked, the OnlyV preview window displays an edit button which allows you to modify the text of the chosen verses. This is typically used to abbreviate a verse (e.g. to replace some of the text with an ellipsis).
+
 **Miscellaneous => Logging Level** - This refers to the level of detail that is recorded in the OnlyV log files. The levels appear in order of descending verbosity. The default value is "Information". It's important that you DO NOT set the level to Debug or Verbose unless investigating a problem. The log files are stored in "Documents\OnlyV\Logs".
 
 ## Command-Line Options
