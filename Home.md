@@ -55,3 +55,7 @@ The "--nosettings" switch can be specified if you want to hide the "Settings" bu
 # Log
 
 OnlyV maintains a log (a simple text file) of activity which can be useful if you run into problems. The log is stored in the "Documents\OnlyV\Logs" folder.
+
+# Tech Support
+
+If you need help or want to report report bugs please do so in the [Issues](https://github.com/AntonyCorbett/OnlyV/issues) page (use the **New issue** button and follow the instructions). Note that all of these pages are in the public domain.
