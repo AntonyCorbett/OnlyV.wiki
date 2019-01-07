@@ -22,6 +22,8 @@ This section describes each of the settings in detail. Note that I try to keep t
 
 **Image Style => Theme** - Select from a list of available themes (currently a rather limited selection). An OnlyV theme determines image properties such as typeface, colour, background image, etc. It is possible to create your own themes using the [[OnlyV Theme Creator tool|Theme Creator]].
 
+Tip - Go to the Preview page and click the Display button to display your image before you select a theme. This allows you to preview the theme.
+
 **Image Style => Text scaling** - Use the slider to override the size of the text that is specified in the theme.
 
 **Image Style => Use background image** - If checked, this setting will override that specified in the theme. Has no effect if the theme doesn't include a background image.
