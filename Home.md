@@ -36,9 +36,9 @@ Tip - Go to the Preview page and click the Display button to display your image 
 
 **Image Style => Show a tilde between paragraphs in a single verse** - If checked, OnlyV inserts a tilde character between paragraphs when a single verse contains multiple paragraphs. This typically occurs in sections of poetry or songs (e.g. in the Psalms).
 
-**Image Style => Trim punctuation**
+**Image Style => Trim punctuation** - If checked, OnlyV removes any punctuation marks from the end of the text.
 
-**Image Style => Trim quotation marks**
+**Image Style => Trim quotation marks** - If checked, OnlyV attempts to remove orphaned quotation marks from the text. For example, if a quotation begins in a preceeding verse but concludes at the end of the selected verses, OnlyV will remove the extraneous quotation mark.
 
 **Image Style => Show verse numbers** - If checked, verse numbers are shown as superscript text.
 
