@@ -26,7 +26,7 @@ Please also see [[JwMediaWin|https://github.com/AntonyCorbett/JwlMediaWin]] whic
 
 Tip - Go to the Preview page and click the Display button to display your image before you select a theme. This allows you to preview the theme.
 
-**Image Style => Text scaling** - Use the slider to override the size of the text that is specified in the theme.
+**Image Style => Text scaling** - Use the slider to override the size of the text that is specified in the theme. Use the RESET button to reset the scaling to 100% so that the text size is as designed in the theme.
 
 **Image Style => Use background image** - If checked, this setting will override that specified in the theme. Has no effect if the theme doesn't include a background image.
 
